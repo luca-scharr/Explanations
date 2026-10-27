@@ -4,7 +4,7 @@ Long-form interactive explainers, one folder per topic. Each folder holds a stan
 
 | Folder | Page | Last updated |
 |---|---|---|
-| [`reasoning-models/`](reasoning-models/) | Anatomy of a Reasoner: how the open reasoning models of 2026 are built | 26 Oct 2026 |
+| [`reasoning-models/`](reasoning-models/) | Anatomy of a Reasoner: how the open reasoning models of 2026 are built | 27 Oct 2026 |
 
 ## Using a page on a website
 
