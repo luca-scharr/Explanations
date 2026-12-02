@@ -1,21 +1,21 @@
 # Explanations
 
-Long-form interactive explainers, one folder per topic. Each folder holds a standalone page (`index.html`) that opens directly in a browser and can be served as-is from a website.
+Long-form interactive explainers, one folder per topic. Each folder holds a standalone page (`index.html`), published with GitHub Pages at [luca-scharr.github.io/Explanations](https://luca-scharr.github.io/Explanations/).
 
-| Folder | Page | Last updated |
-|---|---|---|
-| [`reasoning-models/`](reasoning-models/) | Anatomy of a Reasoner: how the open reasoning models of 2026 are built | 2 Dec 2026 |
+| Page | Read online | Source | Last updated |
+|---|---|---|---|
+| Anatomy of a Reasoner: how the open reasoning models of 2026 are built | [luca-scharr.github.io/Explanations/reasoning-models](https://luca-scharr.github.io/Explanations/reasoning-models/) | [`reasoning-models/`](https://github.com/luca-scharr/Explanations/tree/main/reasoning-models) | 2 Dec 2026 |
 
 ## Using a page on a website
 
-Copy or serve the folder unchanged, so that `reasoning-models/index.html` is reachable at a URL such as `/explanations/reasoning-models/`, and link to it. Station links like `#attention` work on that URL.
-
-To show a page inside another page, embed it in an iframe:
+Link to the published page; station links such as [`#attention`](https://luca-scharr.github.io/Explanations/reasoning-models/#attention) work on it. To show a page inside another page, embed it in an iframe:
 
 ```html
-<iframe src="/explanations/reasoning-models/" title="Anatomy of a Reasoner"
+<iframe src="https://luca-scharr.github.io/Explanations/reasoning-models/" title="Anatomy of a Reasoner"
         style="width: 100%; height: 100vh; border: 0"></iframe>
 ```
+
+To host a copy yourself, serve the folder unchanged, so that `index.html` is reachable at a URL such as `/explanations/reasoning-models/`.
 
 Don't paste the page's markup into another document. It sets global styles on `:root` and `body` and relies on its own element ids, so it would clash with the host page.
 
@@ -34,6 +34,6 @@ The script accepts both the artifact download and the bare page fragment. It add
 
 ## Licence
 
-The pages, including their text, figures and inline scripts, are licensed under [CC BY 4.0](LICENSE): you may share and adapt them with attribution, for example "Luca Scharr, *Anatomy of a Reasoner* (2026), github.com/luca-scharr/Explanations". The code in [`tools/`](tools/) is under the [MIT licence](tools/LICENSE).
+The pages, including their text, figures and inline scripts, are licensed under [CC BY 4.0](LICENSE): you may share and adapt them with attribution, for example "Luca Scharr, *Anatomy of a Reasoner* (2026), luca-scharr.github.io/Explanations/reasoning-models". The code in [`tools/`](tools/) is under the [MIT licence](tools/LICENSE).
 
 The pages load fonts from Google Fonts (SIL Open Font License) and MathJax (Apache 2.0) from public CDNs; neither is redistributed here.

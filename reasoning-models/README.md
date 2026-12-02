@@ -2,7 +2,7 @@
 
 **Anatomy of a Reasoner** follows one request ("What is the sum of all prime numbers below 100?") through the open-weight reasoning models of late 2026, in 13 stations. They cover the whole architecture and the three budgets (FLOPs, bytes and steps), then the residual stream, vision input, Engram memory, the KV cache, fast weights, mixture-of-experts, thinking and decoding, image generation, reinforcement learning and tool use. A ledger of design decisions closes the page. The six models highlighted throughout are DeepSeek-V4.1-Flash, DeepSeek-V4-Pro, Kimi K3.1 Pro, MiMo-V2.6-Pro, GLM-5.3 and Qwen3.6-35B-A3B.
 
-Open `index.html` in a browser. Every station opens with a four-part summary (situation, task, action, result). Derivations sit in collapsible detours, and about fifteen interactive benches let you change model shapes and context lengths and see the effect.
+Read it online at [luca-scharr.github.io/Explanations/reasoning-models](https://luca-scharr.github.io/Explanations/reasoning-models/), or open `index.html` in a browser. Every station opens with a four-part summary (situation, task, action, result). Derivations sit in collapsible detours, and about fifteen interactive benches let you change model shapes and context lengths and see the effect.
 
 ## Sources
 
