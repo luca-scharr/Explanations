@@ -4,7 +4,7 @@ Long-form interactive explainers, one folder per topic. Each folder holds a stan
 
 | Folder | Page | Last updated |
 |---|---|---|
-| [`reasoning-models/`](reasoning-models/) | Anatomy of a Reasoner: how the open reasoning models of 2026 are built | 27 Oct 2026 |
+| [`reasoning-models/`](reasoning-models/) | Anatomy of a Reasoner: how the open reasoning models of 2026 are built | 2 Dec 2026 |
 
 ## Using a page on a website
 
@@ -19,7 +19,7 @@ To show a page inside another page, embed it in an iframe:
 
 Don't paste the page's markup into another document. It sets global styles on `:root` and `body` and relies on its own element ids, so it would clash with the host page.
 
-If the website lives in its own repository, this repo can be added as a submodule (`git submodule add https://github.com/luca-scharr/Explanations explanations`). The repo is private, so a build that runs elsewhere, for example GitHub Actions, needs a token with read access.
+If the website lives in its own repository, this repo can be added as a submodule (`git submodule add https://github.com/luca-scharr/Explanations explanations`).
 
 ## Updating a page
 
@@ -31,3 +31,9 @@ python3 tools/wrap_artifact.py ~/Downloads/anatomy-of-a-reasoner.html reasoning-
 ```
 
 The script accepts both the artifact download and the bare page fragment. It adds a proper `<head>`, keeps the small style reset the page expects, and drops the claude.ai-specific meta tag.
+
+## Licence
+
+The pages, including their text, figures and inline scripts, are licensed under [CC BY 4.0](LICENSE): you may share and adapt them with attribution, for example "Luca Scharr, *Anatomy of a Reasoner* (2026), github.com/luca-scharr/Explanations". The code in [`tools/`](tools/) is under the [MIT licence](tools/LICENSE).
+
+The pages load fonts from Google Fonts (SIL Open Font License) and MathJax (Apache 2.0) from public CDNs; neither is redistributed here.
